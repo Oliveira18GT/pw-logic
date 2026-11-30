@@ -1,12 +1,13 @@
-print("=== CALCULADORA DE DESCONTO ===")
-produto = input("Nome do produto: ")
-preco = float(input("Preço R$: "))
-desconto = float(input("Desconto (%): ")).replace(("," "."))
+idade = int(input("Qual sua idade: "))
+altura = float(input("Qual a sua altura: "))
 
-valor_desconto = preco * (desconto / 100)
-preco_final = preco - valor_desconto
-
-print(f"\nProduto: {produto}")
-print(f"Preço original: R$ {preco:.2f}")
-print(f"Desconto: R$ {desconto:.2f}%")
-print(f"Preço final: R$ {preco_final:.2f}")
+if idade < 4:
+    print("Entrada gratuita! Precisa de acompanhante!")
+elif idade <= 12 and altura >= 1.20:
+    print("Meia-entrada infantil. Pode ir em todos os brinquedos!")
+elif idade <= 12 and altura < 1.20:
+    print("Meia-entrada infantil. Apenas brinquedos para crianças!")
+elif idade >= 13 and idade <= 64:
+    print("Entrada inteira.")
+else:
+    print("Entrada gratuita para idosos (65+)!")
