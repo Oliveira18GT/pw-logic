@@ -1,7 +1,6 @@
-celsius = float(input("Temperatura em Celsius: "))
-fahrenheit = (celsius * 9/5) + 32
-print(f"{celsius}ºC = {fahrenheit:.1f}ºF")
+salario = float(input("Digite seu salário: "))
 
-fahrenheit = float(input("Temperatura em Fahrenheit: "))
-celsius = (fahrenheit - 32) / 1.8
-print(f"{fahrenheit}ºF = {celsius:.1f}ºC")
+slr = salario * 0.15% + salario
+slr1 = slr + salario
+
+print(f"Seu salário que é R${salario}, fica assim com 15% de aumento: R${slr1:.2f}!")
