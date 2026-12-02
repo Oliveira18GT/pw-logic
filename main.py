@@ -1,6 +1,10 @@
-salario = float(input("Digite seu salário: "))
+from decimal import Decimal
 
-slr = salario * 0.15% + salario
-slr1 = slr + salario
+horas_semanais = Decimal(input("Horas trabalhadas por semana: ").replace(",", "."))
+valor_por_hora = Decimal(input("Valor pago por hora (R$): ").replace(",", "."))
 
-print(f"Seu salário que é R${salario}, fica assim com 15% de aumento: R${slr1:.2f}!")
+salario_semanal = horas_semanais * valor_por_hora
+salario_mensal = salario_semanal * 4
+
+print(f"Salário semanal: R$ {salario_semanal:.2f}".replace(".", ","))
+print(f"Salário mensal: R$ {salario_mensal:.2f}".replace(".", ","))
